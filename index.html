@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harvest Moon Web</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:#14251c;
+}
+.hero{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:24px;
+ background:
+ linear-gradient(180deg,#10251a66,#07140ddd),
+ url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400')
+ center/cover;
+}
+.panel{
+ width:100%;
+ max-width:520px;
+ text-align:center;
+ padding:30px 22px;
+ border:1px solid #ffffff35;
+ border-radius:22px;
+ background:#10251de8;
+ box-shadow:0 20px 60px #0008;
+}
+.logo{font-size:52px}
+h1{font-size:30px;margin:12px 0 6px}
+.sub{color:#c4d7c6;font-size:14px}
+.game{
+ margin:25px 0;
+ border-radius:14px;
+ overflow:hidden;
+ background:#243e2d;
+}
+.game img{width:100%;display:block}
+.info{padding:12px}
+button{
+ width:100%;
+ padding:16px;
+ border:0;
+ border-radius:12px;
+ background:#70c65d;
+ color:#102512;
+ font-size:17px;
+ font-weight:bold;
+}
+button:disabled{opacity:.55}
+.status{
+ margin-top:15px;
+ font-size:12px;
+ color:#a9c5ad;
+}
+footer{margin-top:25px;color:#8fa994;font-size:11px}
+</style>
+</head>
+<body>
+<div class="hero">
+ <main class="panel">
+  <div class="logo">🌾</div>
+  <h1>HARVEST MOON</h1>
+  <div class="sub">SAVE THE HOMELAND</div>
+
+  <div class="game">
+   <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+   alt="Pemandangan pedesaan">
+   <div class="info">
+    PlayStation 2 · USA Edition
+   </div>
+  </div>
+
+  <button disabled>COMING SOON</button>
+
+  <div class="status">
+   Game launcher berhasil dimuat.<br>
+   Emulator sedang dalam tahap integrasi.
+  </div>
+
+  <footer>
+   HARVEST MOON WEB · BROWSER EDITION
+  </footer>
+ </main>
+</div>
+</body>
+</html>
